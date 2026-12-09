@@ -1,0 +1,92 @@
+<div align="center">
+
+<img src="assets/header.svg" alt="M.A. Kaushik - B.Tech CSE, Data Analytics and Machine Learning Enthusiast" width="100%"/>
+
+<img src="assets/typing.svg" alt="Data Analytics and Machine Learning Enthusiast | Python, pandas, NumPy, SQL | B.Tech CSE at Amrita Vishwa Vidyapeetham" width="100%"/>
+
+<a href="https://discord.gg/prettylilmonkey"><img src="assets/orb-discord.svg" alt="Discord" height="104"/></a> <a href="https://facebook.com/Kaushik-Arunachalam"><img src="assets/orb-facebook.svg" alt="Facebook" height="104"/></a> <a href="https://instagram.com/kau_yukai._"><img src="assets/orb-instagram.svg" alt="Instagram" height="104"/></a> <a href="https://linkedin.com/in/kaushik-arunachalam"><img src="assets/orb-linkedin.svg" alt="LinkedIn" height="104"/></a> <a href="https://pinterest.com/Kaushik-Arunachalam"><img src="assets/orb-pinterest.svg" alt="Pinterest" height="104"/></a> <a href="mailto:kaushikarunachalam@gmail.com"><img src="assets/orb-email.svg" alt="email" height="104"/></a>
+
+<img src="assets/divider.svg" alt="" width="100%"/>
+
+<a href="#about"><img src="assets/btn-about.svg" alt="About"/></a> <a href="#skills"><img src="assets/btn-skills.svg" alt="Skills"/></a> <a href="#tech-stack"><img src="assets/btn-stack.svg" alt="Tech Stack"/></a> <a href="#telemetry"><img src="assets/btn-telemetry.svg" alt="Telemetry"/></a> <a href="#leetcode"><img src="assets/btn-leetcode.svg" alt="LeetCode"/></a>
+
+</div>
+
+<a id="about"></a>
+<img src="assets/h-about.svg" alt="About Me" width="100%"/>
+
+<div align="center">
+<img src="assets/about.svg" alt="Hi, I’m M.A. Kaushik | B.Tech CSE | Amrita Vishwa Vidyapeetham (2024–2028) | Data Analytics &amp; Machine Learning Enthusiast | Skills: Python | pandas | NumPy | Data Visualization | SQL | Focused on building projects that transform data into insights" width="100%"/>
+</div>
+
+<img src="assets/divider.svg" alt="" width="100%"/>
+
+<a id="skills"></a>
+<img src="assets/h-skills.svg" alt="Skills" width="100%"/>
+
+<div align="center">
+<img src="assets/skills.svg" alt="Skills: Python, pandas, NumPy, Data Visualization, SQL, Power BI, R, C, C++, Java, JavaScript, Anaconda" width="100%"/>
+</div>
+
+<a id="tech-stack"></a>
+<img src="assets/h-stack.svg" alt="Tech Stack" width="100%"/>
+
+<details>
+<summary><img src="assets/sum-stack.svg" alt="Open the launch bay: full tech stack"/></summary>
+<br>
+
+<img src="assets/stack-1.svg" alt="Languages: C, C++, Haskell, HTML5, Java, JavaScript, Python, R, CSS3, Rust, TypeScript, PowerShell" width="100%"/>
+
+<img src="assets/stack-2.svg" alt="Frameworks &amp; Libraries: Angular, Bootstrap, Django, JWT, JavaFX, NodeJS, Nodemon, React Query, React, Web3.js" width="100%"/>
+
+<img src="assets/stack-3.svg" alt="Cloud &amp; Deployment: Render, Vercel, Firebase, Azure, Cloudflare, Google Cloud" width="100%"/>
+
+<img src="assets/stack-4.svg" alt="Databases: MongoDB, MySQL, Redis, SQLite" width="100%"/>
+
+<img src="assets/stack-5.svg" alt="Data &amp; Tools: Anaconda, Apache Airflow, Power BI, Notion" width="100%"/>
+
+<img src="assets/stack-6.svg" alt="Hardware: Arduino, Raspberry Pi" width="100%"/>
+
+<img src="assets/stack-7.svg" alt="Gaming: Steam, Epic Games, PlayStation Network" width="100%"/>
+
+</details>
+
+<a id="telemetry"></a>
+<img src="assets/h-telemetry.svg" alt="GitHub Telemetry" width="100%"/>
+
+<div align="center">
+<img alt="GitHub telemetry: stars, commits, streaks, top languages and an activity star map" src="https://raw.githubusercontent.com/kaushik-arunachalam/kaushik-arunachalam/output/telemetry.svg" width="100%"/>
+</div>
+
+<details>
+<summary><img src="assets/sum-snake.svg" alt="Contribution snake"/></summary>
+<br>
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kaushik-arunachalam/kaushik-arunachalam/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kaushik-arunachalam/kaushik-arunachalam/output/github-snake.svg">
+  <img alt="Contribution snake eating my commits" src="https://raw.githubusercontent.com/kaushik-arunachalam/kaushik-arunachalam/output/github-snake-dark.svg" width="100%">
+</picture>
+</div>
+
+</details>
+
+<a id="leetcode"></a>
+<img src="assets/h-leetcode.svg" alt="LeetCode Mission Log" width="100%"/>
+
+<div align="center">
+<a href="https://leetcode.com/u/kaushik-arunachalam/">
+<img alt="LeetCode stats: problems solved, difficulty breakdown, acceptance and a submission star map" src="https://raw.githubusercontent.com/kaushik-arunachalam/kaushik-arunachalam/output/leetcode.svg" width="100%"/>
+</a>
+</div>
+
+<div align="center">
+
+<img src="assets/footer.svg" alt="Thanks for stopping by" width="100%"/>
+
+<a href="https://visitcount.itsvg.in"><img src="assets/btn-visitors.svg" alt="Cosmic visitors"/></a> <img src="https://komarev.com/ghpvc/?username=kaushik-arunachalam&label=total&color=8c7cff&style=flat-square" alt="Profile views"/>
+
+</div>
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
