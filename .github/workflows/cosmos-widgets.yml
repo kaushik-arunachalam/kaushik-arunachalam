@@ -1,0 +1,56 @@
+name: Generate cosmos widgets
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install fonts and icons
+        run: npm install --no-save --no-package-lock @fontsource/unbounded@5.3.1 @fontsource/space-grotesk@5.3.1 simple-icons@16.40.0
+
+      - name: Contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake-dark.svg?color_snake=%23ff7ac6&color_dots=%23161040,%23352a6b,%23584db8,%238c7cff,%235ce1e6&color_dots_empty=%23161040
+            dist/github-snake.svg?color_snake=%23ff7ac6&color_dots=%23ebedf0,%23c4b5ff,%238c7cff,%235c4bd8,%233b1a80
+
+      - name: Build themed images
+        run: |
+          python3 scripts/build_base.py
+          python3 scripts/build_extra.py
+
+      - name: Telemetry card
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/telemetry.py "${{ github.repository_owner }}" dist/telemetry.svg
+
+      - name: LeetCode card
+        continue-on-error: true
+        run: python3 scripts/leetcode.py "kaushik-arunachalam" dist/leetcode.svg
+
+      - name: Publish to output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
