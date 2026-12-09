@@ -107,7 +107,7 @@ button("btn-skills.svg", "SKILLS", LAV)
 button("btn-stack.svg", "TECH STACK", PINK)
 button("btn-telemetry.svg", "TELEMETRY", GOLD)
 button("btn-leetcode.svg", "LEETCODE", CYAN)
-button("btn-visitors.svg", "COSMIC VISITORS", GOLD)
+button("btn-visitors.svg", "WARP TO MY REPOS", GOLD, chevron=True)
 
 
 # ---------------------------------------------------------------- icon helpers
