@@ -73,7 +73,7 @@
 
 <img src="https://raw.githubusercontent.com/kaushik-arunachalam/kaushik-arunachalam/output/assets/footer.svg" alt="End of transmission: signal strong, data cleaner. over and out." width="100%"/>
 
-<a href="https://visitcount.itsvg.in"><img src="https://raw.githubusercontent.com/kaushik-arunachalam/kaushik-arunachalam/output/assets/btn-visitors.svg" alt="Cosmic visitors"/></a> <img src="https://komarev.com/ghpvc/?username=kaushik-arunachalam&label=total&color=8c7cff&style=flat-square" alt="Profile views"/>
+<a href="https://github.com/kaushik-arunachalam?tab=repositories"><img src="https://raw.githubusercontent.com/kaushik-arunachalam/kaushik-arunachalam/output/assets/btn-visitors.svg" alt="Warp to my repos"/></a> <img src="https://komarev.com/ghpvc/?username=kaushik-arunachalam&label=total&color=8c7cff&style=flat-square" alt="Profile views"/>
 
 </div>
 
